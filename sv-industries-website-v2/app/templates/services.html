@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block title %}Finishing & Coating Systems — SV Industries{% endblock %}
+{% block content %}
+<h2>Finishing & Coating Systems</h2>
+<p class="lead">Precision application, durable protection, and refined aesthetics across substrates.</p>
+
+<div class="grid-2">
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-wood.svg') }}" alt="Wood coating">
+    <h4>Wood Coating</h4>
+    <p>Automated finishes for furniture, joinery, and architectural elements.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-glass.svg') }}" alt="Glass coating">
+    <h4>Glass Coating</h4>
+    <p>Clarity and protection for architectural & automotive glass.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-ceramic.svg') }}" alt="Ceramic coating">
+    <h4>Ceramic Coating</h4>
+    <p>Flawless, precise coverage for high-performance ceramic applications.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-metal.svg') }}" alt="Metal coating">
+    <h4>Metal Coating</h4>
+    <p>Corrosion resistance and long-term durability for components & machinery.</p>
+  </div>
+</div>
+
+<h3>Spray Systems</h3>
+<ul class="list">
+  <li>Spray Master Pro Series</li>
+  <li>Spraying Machines</li>
+  <li>Dry & Wet Spray Booths</li>
+  <li>Customized Solutions</li>
+</ul>
+{% endblock %}

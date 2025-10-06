@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}Contact — SV Industries{% endblock %}
+{% block content %}
+<h2>Contact Us</h2>
+<p class="lead">Tell us about your project. We typically reply within one business day.</p>
+
+{% if mode == 'formspree' %}
+<div class="notice">Form mode: <strong>Formspree</strong>. Your form will submit directly to Formspree.</div>
+<form class="form" action="{{ config['FORMSPREE_ENDPOINT'] }}" method="POST">
+{% else %}
+<div class="notice">Form mode: <strong>Local</strong>. The form will POST to the Flask backend and print to console.</div>
+<form class="form" action="{{ url_for('site.contact_submit') }}" method="POST">
+{% endif %}
+  <div class="grid-2">
+    <label>Full name* <input required name="name" type="text" placeholder="Your name"></label>
+    <label>Company <input name="company" type="text" placeholder="Company name"></label>
+    <label>Email* <input required name="email" type="email" placeholder="you@example.com"></label>
+    <label>Phone <input name="phone" type="tel" placeholder="+91…"></label>
+    <label class="span-2">Service of interest
+      <select name="service">
+        <option>Wood Coating</option>
+        <option>Glass Coating</option>
+        <option>Ceramic Coating</option>
+        <option>Metal Coating</option>
+        <option>Air Technology</option>
+        <option>Material Handling</option>
+        <option>Other / Not sure</option>
+      </select>
+    </label>
+    <label class="span-2">Message* <textarea required name="message" rows="4" placeholder="Describe your requirement…"></textarea></label>
+  </div>
+  <label class="consent"><input required type="checkbox"> I agree to be contacted about my enquiry.</label>
+  <button class="btn-primary" type="submit">Send enquiry</button>
+</form>
+{% endblock %}

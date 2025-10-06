@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}SV Industries — Finishing, Air Tech & Material Handling{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-text">
+    <h1>One-Point Engineering Solutions</h1>
+    <p>Finishing & coating systems, air technology, and material handling — built for reliability and scale.</p>
+    <div class="cta-row">
+      <a class="btn-primary" href="{{ url_for('site.contact') }}">Talk to an expert</a>
+      <a class="btn-secondary" href="{{ url_for('site.services') }}">Explore services</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="{{ url_for('static', filename='img/hero-sample.svg') }}" alt="Illustration of industrial systems">
+  </div>
+</section>
+
+<section class="cards">
+  <article class="card">
+    <h3>Finishing & Coating</h3>
+    <p>Spray Master Pro series, dry/wet spray booths, and custom automation for wood, glass, ceramic, and metal.</p>
+    <a href="{{ url_for('site.services') }}" class="card-link">Learn more →</a>
+  </article>
+  <article class="card">
+    <h3>Air Technology</h3>
+    <p>DustGuard collectors, CycloneX fine dust cyclones, ChemGuard scrubbers, HVAC & Air Handling Units.</p>
+    <a href="{{ url_for('site.airtech') }}" class="card-link">Learn more →</a>
+  </article>
+  <article class="card">
+    <h3>Material Handling</h3>
+    <p>ConveyoMax conveyors, FloorGlide floor systems, and SkyTraverse overhead solutions.</p>
+    <a href="{{ url_for('site.material') }}" class="card-link">Learn more →</a>
+  </article>
+</section>
+{% endblock %}

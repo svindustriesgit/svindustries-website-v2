@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}SV Industries{% endblock %}</title>
+  <meta name="description" content="SV Industries delivers finishing & coating, air technology, and material handling solutions.">
+  <meta name="keywords" content="SV Industries, coating, spray booth, dust collector, scrubber, HVAC, conveyors, India">
+  <link rel="icon" href="{{ url_for('static', filename='img/logo.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"SV Industries",
+    "url":"https://example.com",
+    "logo":"{{ url_for('static', filename='img/logo.svg') }}",
+    "email":"svindustriesbengaluru@outlook.com",
+    "telephone":"+91 7975867154",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ground Floor, No. 257, Mysore Road, K H Ranganatha Colony",
+      "addressLocality": "Bengaluru Urban",
+      "addressRegion": "Karnataka",
+      "postalCode": "560002",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="{{ url_for('static', filename='img/logo.svg') }}" class="logo" alt="SV Industries logo">
+      <span>SV Industries</span>
+    </div>
+    <nav class="topnav">
+      <a href="{{ url_for('site.home') }}" class="{{ 'active' if page=='home' else '' }}">Home</a>
+      <a href="{{ url_for('site.services') }}" class="{{ 'active' if page=='services' else '' }}">Finishing & Coating</a>
+      <a href="{{ url_for('site.airtech') }}" class="{{ 'active' if page=='airtech' else '' }}">Air Technology</a>
+      <a href="{{ url_for('site.material') }}" class="{{ 'active' if page=='material' else '' }}">Material Handling</a>
+      <a href="{{ url_for('site.about') }}" class="{{ 'active' if page=='about' else '' }}">About</a>
+      <a href="{{ url_for('site.contact') }}" class="btn-primary {{ 'active' if page=='contact' else '' }}">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <aside class="sidenav" id="sidenav">
+    <div class="sidenav-section">Explore</div>
+    <a href="{{ url_for('site.services') }}">Finishing Systems</a>
+    <a href="{{ url_for('site.airtech') }}">Air Technology</a>
+    <a href="{{ url_for('site.material') }}">Material Handling</a>
+    <div class="sidenav-section">Company</div>
+    <a href="{{ url_for('site.about') }}">About</a>
+    <a href="{{ url_for('site.contact') }}">Contact</a>
+  </aside>
+
+  <main class="content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> SV Industries. All rights reserved.</div>
+    <div class="links">
+      <a href="{{ url_for('site.services') }}">Services</a>
+      <a href="{{ url_for('site.contact') }}">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>

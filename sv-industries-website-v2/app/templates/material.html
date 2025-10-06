@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Material Handling Systems — SV Industries{% endblock %}
+{% block content %}
+<h2>Material Handling Systems</h2>
+<p class="lead">Seamless, safe, and scalable movement of goods.</p>
+
+<div class="grid-2">
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-belt.svg') }}" alt="Conveyor belt">
+    <h4>ConveyoMax Series</h4>
+    <p>Belt, roller, chain, bucket, and gravity conveyors.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-floor.svg') }}" alt="Floor system">
+    <h4>FloorGlide Conveyors</h4>
+    <p>Floor-mounted conveyor systems for efficient plant layouts.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-overhead.svg') }}" alt="Overhead conveyor">
+    <h4>SkyTraverse Overhead</h4>
+    <p>Overhead conveyors for vertical space utilization.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-crate.svg') }}" alt="Crate trolleys">
+    <h4>CrateMover Trolleys</h4>
+    <p>Customizable trolleys for crate movement.</p>
+  </div>
+</div>
+{% endblock %}

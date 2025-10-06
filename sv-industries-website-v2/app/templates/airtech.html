@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Air Technology & Systems — SV Industries{% endblock %}
+{% block content %}
+<h2>Air Technology & Systems</h2>
+<p class="lead">Elevating air quality: collection, scrubbing, conditioning, and control.</p>
+
+<div class="grid-2">
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-dust.svg') }}" alt="Dust collection">
+    <h4>DustGuard Centralized Collectors</h4>
+    <p>Wood/sanding dust, metal powder, buffing & powder dust collection.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-cyclone.svg') }}" alt="Cyclone">
+    <h4>CycloneX Fine Dust Cyclones</h4>
+    <p>High-efficiency fine particle separation for industrial processes.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-scrubber.svg') }}" alt="Scrubber">
+    <h4>ChemGuard Scrubber Systems</h4>
+    <p>Dry & wet scrubbing for chemical and particulate contaminants.</p>
+  </div>
+  <div class="feature">
+    <img src="{{ url_for('static', filename='img/sample-hvac.svg') }}" alt="HVAC">
+    <h4>ClimateFlow HVAC</h4>
+    <p>Industrial HVAC & Air Handling Units for comfort and control.</p>
+  </div>
+</div>
+{% endblock %}
